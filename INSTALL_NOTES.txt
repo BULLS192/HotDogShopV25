@@ -1,0 +1,12 @@
+V25 — Change 2 + Change 3 + nested Firebase fix
+
+Base source:
+- camarillo_darts_v21_currentTournament_playerdb_sync.zip
+
+Included:
+1. Nested/double-wrapped Firebase playerDatabase normalization
+2. Change 2: loser-bracket first-round anti-rematch seeding
+3. Change 3: weekly-series "other players" points apply only to players in that night's tournament
+
+Not included:
+- finals visual bracket work
